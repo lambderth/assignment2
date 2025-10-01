@@ -1,0 +1,44 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Eclipse/IDE metadata
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.externalToolBuilders/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs and reports
+*.log
+app/target/
+app/build/
+app/.gradle/
+
+# Java
+*.class
+
+# Serenity/Reports
+target/
+site/
+**/serenity/*.json
+**/serenity/*.xml
+**/serenity/*.txt
+
+# WebDriver binaries (if downloaded manually)
+drivers/
+
+# Node (if ever used for tooling)
+node_modules/
